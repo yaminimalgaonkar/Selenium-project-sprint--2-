@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Movie Ticket Booking Automation">
+
+    <test name="Movie Ticket Booking Tests">
+
+        <classes>
+        <class name="com.movieticket.tests.BookingSubmissionTest"/>
+<class name="com.movieticket.tests.BookingConfirmationTest"/>
+            <class name="com.movieticket.tests.HomePageTest"/>
+            <class name="com.movieticket.tests.ShowtimeTest"/>
+            <class name="com.movieticket.tests.SeatSelectionTest"/>
+            <class name="com.movieticket.tests.BookingValidationTest"/>
+            <class name="com.movieticket.tests.BookingEndToEndTest"/>
+        </classes>
+
+    </test>
+
+</suite>
